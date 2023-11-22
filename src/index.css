@@ -1,3 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
@@ -10,4 +14,123 @@ body {
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+.App {
+  text-align: center;
+  height: 400vh;
+  width: 100vh;
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+  top: 0;
+  position: sticky;
+  z-index: -100;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+img {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures the image covers the entire container */
+  object-position: center; /* Centers the image */
+  z-index: -100; /* Places the image behind other content */
+  transition: ease-in-out;
+  transition: .1s;
+}
+
+
+.sdiv {
+
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  /* margin: 10px; */
+  font-size: 16px;
+  position: absolute;
+  overflow: hidden;
+  background: #000000 rgba(0, 0, 0, 0.664) ;
+  border: white 1px dotted;
+  
+}
+
+.sdiv:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: inherit;
+  backdrop-filter: blur(10px); /* Adjust the blur amount for the glass effect */
+  z-index: -1;
+}
+
+.b{
+  font-size: 36px;
+}
+
+.g{
+  font-size: 40px;
+}
+
+.navbar
+  /* GlassNavbar.css */
+ {
+  background-color: rgba(255, 255, 255, 0.151); /* Semi-transparent white for the glass effect */
+  backdrop-filter: blur(100px); /* Adjust the blur amount for the glass effect */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  opacity: .3;
+  z-index: 10;
+  transition: background-color 0.3s ease; /* Add a smooth transition effect */
+  height: 50px;
+}
+
+.navbar.hidden {
+  background-color: rgba(255, 255, 255, 0); /* Fully transparent when hidden */
+  opacity: .1;
+}
+
+
+
+@media only screen and (max-width: 600px) {
+  body {
+   width: 100vh;
+  }
+  .App {
+
+    height: 400%;
+    width: 100%;
+  }
+
+  .App-header{
+    height: auto;
+    width: 100%;
+  }
 }
