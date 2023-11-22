@@ -109,7 +109,7 @@ function App() {
       style={{ opacity: 0, x: -50 }}
       animate={controls}>
  <h3 className=' a sdiv top-[335%]  left-[30%]'>
-   <p className='g'> Get yours Beast Cuztomized </p> Available IN all Top eCommerce  </h3>
+   <p className='g'> Get your Beast Cuztomized </p> Available IN all Top eCommerce  </h3>
      
     </motion.div>
   
